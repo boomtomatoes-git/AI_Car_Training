@@ -1,0 +1,9 @@
+{
+  "idf.flashType": "UART",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32"
+  },
+  "idf.port": "/dev/cu.wchusbserial1120",
+  "C_Cpp.intelliSenseEngine": "default",
+  "python.defaultInterpreterPath": "/Users/myfile/vscode_project/AI_Car_Training/.venv/bin/python"
+}

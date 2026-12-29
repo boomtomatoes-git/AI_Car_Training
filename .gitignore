@@ -1,0 +1,14 @@
+# Python virtual environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# ESP-IDF build artifacts
+build/
+sdkconfig.old
+
+# Historical course-submission archives
+*.zip
+
+# macOS metadata
+.DS_Store

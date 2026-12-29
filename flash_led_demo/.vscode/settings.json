@@ -1,0 +1,8 @@
+{
+  "idf.espIdfPath": "/Users/boomtomato/.espressif/v5.5.4/esp-idf",
+  "idf.toolsPath": "/Users/boomtomato/.espressif/tools",
+  "idf.pythonInstallPath": "/Users/boomtomato/.espressif/tools/python/v5.5.4/venv/bin/python",
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.port": "/dev/cu.wchusbserial1120",
+  "idf.flashType": "UART"
+}
