@@ -1,16 +1,17 @@
 import cv2  # 导入图像处理模块
 import numpy as np  # 导入NumPy数组处理模块
 import socket  # 导入UDP网络通信模块
-from pathlib import Path  # 导入文件路径工具
+# from pathlib import Path  # 导入文件路径工具（本地图片测试已停用）
 
-path = Path(__file__).with_name("sample.jpeg")  # 获取脚本同目录图像路径
-image = cv2.imread(str(path))  # 读取本地彩色图片
-if image is None:
-    raise SystemExit("图像读取失败")
-print(image.shape)  # 输出高度、宽度以及通道数
-cv2.imshow("Local Image", image)  # 按原尺寸显示图片
-cv2.waitKey(0)  # 等待键盘按键
-cv2.destroyAllWindows()  # 关闭图像窗口
+# 本地图片读取和显示测试已停用（保留原代码，不参与运行）
+# path = Path(__file__).with_name("sample.jpeg")  # 获取脚本同目录图像路径
+# image = cv2.imread(str(path))  # 读取本地彩色图片
+# if image is None:
+#     raise SystemExit("图像读取失败")
+# print(image.shape)  # 输出高度、宽度以及通道数
+# cv2.imshow("UDP image", image)  # 按原尺寸显示图片
+# cv2.waitKey(0)  # 等待键盘按键
+# cv2.destroyAllWindows()  # 关闭图像窗口
 
 # 监听UDP端口并接收单帧数据（端口沿用之前的9998）
 sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)  # 创建IPv4 UDP Socket
