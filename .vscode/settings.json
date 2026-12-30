@@ -9,5 +9,5 @@
   ],
   "cmake.sourceDirectory": "/Users/myfile/vscode_project/AI_Car_Training/flash_led_demo",
   "C_Cpp.intelliSenseEngine": "default",
-  "python.defaultInterpreterPath": "/Users/myfile/vscode_project/AI_Car_Training/.venv/bin/python"
+  "python.defaultInterpreterPath": "/Users/myfile/vscode_project/AI_Car_Training/Python_Car/.venv/bin/python"
 }

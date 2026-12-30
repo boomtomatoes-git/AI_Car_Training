@@ -205,7 +205,7 @@ void app_main(void)
     //     if (esp32_wifi_init_sta())
     // { // 初始化成功才连接
     //     printf("Wi-Fi init: OK\n"); // 输出初始化成功
-    //     bool ok = esp32_wifi_connect("zhouzhou", "Zh-20041230", 3); // 热点、密码、重试上限
+    //     bool ok = esp32_wifi_connect("YOUR_WIFI_SSID", "YOUR_WIFI_PASSWORD", 3); // 热点、密码、重试上限
     //     printf("Wi-Fi connect: %s\n", ok ? "OK" : "FAIL"); // 输出连接结果
     // }
     // else
@@ -217,13 +217,13 @@ void app_main(void)
 
 
         // esp32_wifi_init_sta();//初始化wifi为sta模式
-        // esp32_wifi_connect("zhouzhou", "Zh-20041230", 3);//热点、密码、做多重试3次
+        // esp32_wifi_connect("YOUR_WIFI_SSID", "YOUR_WIFI_PASSWORD", 3);//热点、密码、做多重试3次
 
     if(!esp32_wifi_init_sta()){//检查WIFI初始化结果
         printf("WIFI init:FAIL\n");
         return;
     }
-    if(!esp32_wifi_connect("zhouzhou","Zh-20041230",3)){//连接指定热点
+    if(!esp32_wifi_connect("YOUR_WIFI_SSID","YOUR_WIFI_PASSWORD",3)){//连接指定热点
         printf("WIFI connet:FAIL\n");
         return;
     }
