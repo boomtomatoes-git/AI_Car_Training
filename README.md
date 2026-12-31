@@ -1,6 +1,6 @@
 # AI_Car_Training
 
-铜陵学院生产实习实训——ESP32-CAM 智能小车开发项目（Day01–Day08）。
+铜陵学院生产实习实训——ESP32-CAM 智能小车开发项目（Day01–Day10）。
 
 项目由两部分并列组成：
 
@@ -38,9 +38,22 @@ AI_Car_Training/
 │   │   └── recv_demo.py
 │   ├── Day08_Practice/            # 第8天：多线程基础
 │   │   └── thread_demo.py
+│   ├── Day09_Practice/            # 第9天：枚举与对象组合练习
+│   │   ├── enum_demo.py
+│   │   └── compose_demo.py
+│   ├── Day10_Practice/            # 第10天：PyQt5 窗口与布局练习
+│   │   ├── window_demo.py
+│   │   ├── layout_demo.py
+│   │   ├── inherit_demo.py
+│   │   └── preview.png
 │   ├── cartask.py                 # 核心：CarCmd 发送类 + CarImg 接收类
+│   ├── carcontrol.py              # Day09 总控类：组合 CarCmd + CarImg
+│   ├── command_forwarder.py       # Day09 指令转发、后台图像缓存
+│   ├── main.py                    # Day10 主界面：AI智能小车控制平台
 │   ├── test_cmd.py                # 运动控制指令测试入口
 │   ├── test_img.py                # 后台图传与共享缓存测试入口
+│   ├── test_task.py               # Day09 总控/转发测试入口
+│   ├── test_day10.py              # Day10 主界面测试入口
 │   ├── check_deps.py              # Python 依赖检查
 │   └── requirements.txt
 ├── flash_led_demo/                # Day01 GPIO 闪光灯练习工程
@@ -195,7 +208,29 @@ python test_img.py
 
 `Day08_Practice/thread_demo.py` 可单独运行，观察后台线程 `worker()` 与主线程交替输出。
 
-### 5. Day06 基础练习
+### 5. Day09 总控与指令转发
+
+```bash
+cd Python_Car
+python Day09_Practice/enum_demo.py
+python Day09_Practice/compose_demo.py
+# 修改 test_task.py 中的小车 IP 为 Got ip 后运行
+python test_task.py
+```
+
+### 6. Day10 PyQt5 主界面
+
+```bash
+cd Python_Car
+python main.py                    # 打开主界面（本地预览画面）
+python main.py --ip 192.168.2.2   # 打开并连接小车
+```
+
+主界面包含顶部小车 IP 输入框与“连接设备”按钮、左侧“实时车载画面”区域和右侧“小车运动控制”区域。`Day10_Practice/window_demo.py`、`layout_demo.py`、`inherit_demo.py` 分别演示基础窗口、左右布局和继承 QWidget。
+
+> macOS 上 PyQt5 直接运行脚本可能出现 `std::bad_alloc`，`main.py` 已加入自动改用 `python -c + runpy` 的兼容处理；Windows 无需处理。
+
+### 7. Day06 基础练习
 
 ```bash
 cd Python_Car/Day06_Practice
@@ -230,6 +265,8 @@ python compose_demo.py     # 对象组合与委托调用
 | Day06 | 连续图像发送、控制/图传任务整合、Python 虚拟环境与面向对象基础 |
 | Day07（12-29 晚补做） | Python UDP 运动控制、OpenCV 图像读取、UDP 单帧接收与 JPEG 解码 |
 | Day08（12-29 白天） | Python 多线程接收、持续解码、共享缓存、线程锁与独立副本 |
+| Day09（12-30） | CarControl 总控类、MoveType 枚举、CommandForwarder 指令转发与后台图像缓存 |
+| Day10（12-31） | PyQt5 前端窗口、QLabel/QPixmap 布局、AI智能小车控制平台主界面 |
 
 ## 常见问题
 
